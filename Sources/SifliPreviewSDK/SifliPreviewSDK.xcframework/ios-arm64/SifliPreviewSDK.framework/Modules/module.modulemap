@@ -1,0 +1,6 @@
+framework module SifliPreviewSDK {
+  umbrella header "SifliPreviewSDK.h"
+  export *
+
+  module * { export * }
+}

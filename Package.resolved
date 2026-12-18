@@ -1,0 +1,24 @@
+{
+  "originHash" : "e8a4f405891cbe9e230719581f3ad10f7335bb058217a084ec2a9ad0e5edb492",
+  "pins" : [
+    {
+      "identity" : "sifliocore",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/OpenSiFli/SifliOCore.git",
+      "state" : {
+        "revision" : "d4848b15731cb5da211beb4a49f94693c7169774",
+        "version" : "2.2.7"
+      }
+    },
+    {
+      "identity" : "siflisol2model_ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/OpenSiFli/SifliSol2Model_iOS.git",
+      "state" : {
+        "revision" : "d3a2b12a563968ee0aca5da831b64f3a26a9eea9",
+        "version" : "3.3.10"
+      }
+    }
+  ],
+  "version" : 3
+}
