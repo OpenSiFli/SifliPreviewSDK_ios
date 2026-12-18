@@ -20,6 +20,7 @@
 ///3.3.8 增加心跳帧
 ///3.3.9 投屏sdk从SifliOtaSDK独立
 ///3.3.10 Sol2PreviewVideoSendTask 中ble方式也使用onSocketWriteDone驱动.
-static NSString * const kSDKVersion = @"3.3.10";
+///3.3.11 最低支持iOS13.0
+static NSString * const kSDKVersion = @"3.3.11";
 
 #endif /* VersionConstant_h */
